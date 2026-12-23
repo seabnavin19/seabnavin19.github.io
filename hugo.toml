@@ -62,6 +62,11 @@ pygmentsUseClasses = true
     identifier = "project"
     weight = 2
     url = "/projects/"
+  [[menu.main]]
+    name = "AI Signal"
+    identifier = "aisignal"
+    weight = 3
+    url = "https://aisignal.builtbynavin.com/"
 
 [deployment]
   [[deployment.targets]]
